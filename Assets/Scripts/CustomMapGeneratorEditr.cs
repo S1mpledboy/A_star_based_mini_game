@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEditor;
-
+#if !UNITY_WEBGL
 [CustomEditor(typeof(MapGenerator))]
 public class CustomMapGeneratorEditr : Editor
 {
@@ -17,3 +17,4 @@ public class CustomMapGeneratorEditr : Editor
     }
 
 }
+#endif

@@ -7,6 +7,9 @@ public class PathNode
     public int x, y, weigth;
     public int gCost, hCost, fCost;
     public PathNode cameFromNode;
+    public bool IsCity;   
+    public bool IsRoad;   
+
     public PathNode(int x, int y, int weigth)
     {
         this.x = x;
